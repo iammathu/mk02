@@ -21,7 +21,7 @@ unset($_SESSION['errors']);
 
 // Database connection
 function connectDB() {
-    $conn = mysqli_connect("localhost", "root", "", "permohonan_cuti");
+    $conn = mysqli_connect("localhost", "root", "", "borang_cuti");
 
     if (!$conn) {
         die("Database connection failed: " . mysqli_connect_error());
