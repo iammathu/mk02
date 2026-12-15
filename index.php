@@ -88,10 +88,12 @@ if (isset($_SESSION['form_data'])) {
     unset($_SESSION['form_data']);
 }
 
-// Safe output
 function e($value) {
-    return htmlspecialchars((string)$value, ENT_QUOTES, 'UTF-8');
+    return htmlspecialchars(
+        (string)$value,
+        ENT_QUOTES,
+        'UTF-8'
+    );
 }
-?>
 
 require 'borang_view.php';
