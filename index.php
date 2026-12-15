@@ -96,4 +96,4 @@ function e($value) {
     );
 }
 
-require 'borang_view.php';
+require 'borang.view.php';
